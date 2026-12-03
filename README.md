@@ -4,7 +4,9 @@
 
 ### 👉 [Testar agora](https://daizen-creator.github.io/curriculo-x-vaga/)
 
-<!-- Coloque aqui um GIF da demo: colar a vaga, enviar o PDF e ver o veredito. -->
+![Demonstração: o currículo de exemplo é cortado pelo ATS, o site mostra em que etapa ele parou e o que mudar, e no modo recrutador o corte sobe até a pessoa ser eliminada](docs/demo.gif)
+
+<sub>Demonstração com o currículo de exemplo (fictício) que vem no site. Para gravar de novo: `npm run dev` e depois `node scripts/gravar-demo.mjs`.</sub>
 
 🔒 **Seu currículo não sai do navegador.** Sem IA e sem cadastro. O PDF é lido no seu computador. O único dado que vai para o servidor é o **link da vaga**, quando você pede para buscá-la.
 
