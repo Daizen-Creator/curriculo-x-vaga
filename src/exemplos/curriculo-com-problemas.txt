@@ -1,0 +1,22 @@
+Ana Exemplo da Silva
+ana.exemplo@email.com | São Paulo - SP
+
+Minha jornada
+Desenvolvedora apaixonada por criar interfaces bonitas.
+
+Onde já trabalhei
+Desenvolvedora Front-end · Loja Fictícia S.A.
+Desenvolvimento de telas com ReactJS e consumo de APIs RESTful.
+Sempre atuei com Git e metodologias ágeis.
+
+Desenvolvedora Web Júnior · Agência Exemplo
+Sites institucionais com HTML, CSS e JavaScript.
+
+O que eu sei
+TypeScript, Figma, comunicação clara
+
+Estudos
+Análise e Desenvolvimento de Sistemas · Faculdade Exemplo
+
+Idiomas
+Inglês intermediário

@@ -1,0 +1,27 @@
+Desenvolvedor(a) Front-end Pleno
+
+Sobre a vaga
+Buscamos uma pessoa para construir as telas do nosso app de pagamentos, em um time ágil com sprints de duas semanas.
+
+Responsabilidades
+- Desenvolver interfaces com React e TypeScript
+- Integrar o front-end com APIs REST
+- Participar de code review e cuidar da qualidade do código
+
+Requisitos
+- Experiência mínima de 3 anos com desenvolvimento front-end
+- React, TypeScript, HTML e CSS
+- Consumo de APIs REST
+- Testes automatizados (Jest ou Testing Library)
+- Git
+- Inglês avançado
+- Ensino superior completo ou cursando em áreas de tecnologia
+
+Diferenciais
+- Next.js
+- Docker
+- Experiência com Figma
+
+Benefícios
+- Vale-refeição, plano de saúde e Gympass
+- Trabalho remoto

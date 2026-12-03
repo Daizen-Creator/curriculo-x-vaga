@@ -1,0 +1,25 @@
+Ana Exemplo da Silva
+ana.exemplo@email.com | (11) 90000-0000 | linkedin.com/in/ana-exemplo
+São Paulo - SP
+
+Resumo Profissional
+Desenvolvedora front-end com 4 anos de experiência em React e TypeScript, focada em interfaces acessíveis e testadas.
+
+Experiência Profissional
+Desenvolvedora Front-end · Loja Fictícia S.A. · 03/2023 – Atual
+- Desenvolvi telas de checkout com React e TypeScript, reduzindo erros de pagamento.
+- Integrei o front-end com APIs REST e criei testes automatizados com Jest e Testing Library.
+- Participei de code review semanal em time ágil (Scrum), usando Git e GitHub.
+
+Desenvolvedora Web Júnior · Agência Exemplo · 01/2021 – 02/2023
+- Criei sites institucionais com HTML, CSS e JavaScript.
+- Prototipei interfaces no Figma junto ao time de design.
+
+Formação Acadêmica
+Tecnólogo em Análise e Desenvolvimento de Sistemas · Faculdade Exemplo · 2019 – 2021
+
+Habilidades
+React, TypeScript, JavaScript, HTML, CSS, APIs REST, Testes automatizados, Jest, Git, Figma, Next.js
+
+Idiomas
+Inglês avançado
